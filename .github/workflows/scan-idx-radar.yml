@@ -1,1 +1,56 @@
+name: Scan 945 Emiten BEI (BSJP • BJSP • BPJS)
+
+on:
+  push:
+    paths:
+      - 'idx-radar-v32-bundle.zip'
+  schedule:
+    # 09:07 WIB (02:07 UTC) - Pembukaan Sesi I (Sinyal BPJS)
+    - cron: '7 2 * * 1-5'
+    # 11:47 WIB (04:47 UTC) - Penutupan Sesi I
+    - cron: '47 4 * * 1-5'
+    # 15:41 WIB (08:41 UTC) - Pra-Penutupan Sesi II (Sinyal BSJP & BJSP)
+    - cron: '41 8 * * 1-5'
+    # 16:23 WIB (09:23 UTC) - Rekap Harian Pasca Penutupan BEI
+    - cron: '23 9 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-idx:
+    name: Extract Bundle & Run 6-Gate Scanner
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Auto-Extract ZIP Bundle (If Present)
+        run: |
+          if [ -f "idx-radar-v32-bundle.zip" ]; then
+            unzip -o idx-radar-v32-bundle.zip
+            rm -rf workflows-temp idx-radar-v32-bundle.zip
+          fi
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Execute IDX 6-Gate Scanner
+        run: python scripts/scan_idx.py
+
+      - name: Commit & Push Extracted Files and radar.json
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "IDX Radar Bot"
+          git add -A
+          git diff --staged --quiet || git commit -m "chore(radar): update sinyal BSJP/BJSP/BPJS $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
 
