@@ -1,7 +1,7 @@
 {
   "engine": "IDX Radar & Tracker V3.2 (GitHub Actions Python Engine)",
-  "updatedAtWib": "2026-12-16 16:32 WIB",
-  "runtimeSec": 51.1,
+  "updatedAtWib": "2026-12-16 17:14 WIB",
+  "runtimeSec": 62.1,
   "totalScanned": 945,
   "totalPassed": 10,
   "regulation": "SK Direksi BEI Kep-00158/BEI/10-2026 (ARB 7% >= Rp15; Rp1 Rp1-Rp14)",
@@ -14,7 +14,7 @@
       "prevClose": 454,
       "score": 92,
       "gatesPassed": 6,
-      "rvol": 11.63,
+      "rvol": 11.62,
       "cmf": 0.43,
       "adx": 23.0,
       "rsi": 71.1,
@@ -22,7 +22,7 @@
       "breakout": true,
       "arbFloor": 424,
       "distArbPct": 13.82,
-      "turnoverMn": 923.5,
+      "turnoverMn": 922.3,
       "history60": [
         430.0,
         430.0,
@@ -262,7 +262,7 @@
       "breakout": false,
       "arbFloor": 290,
       "distArbPct": 9.38,
-      "turnoverMn": 5149.2,
+      "turnoverMn": 5148.9,
       "history60": [
         288.0,
         286.0,
@@ -342,7 +342,7 @@
       "breakout": false,
       "arbFloor": 214,
       "distArbPct": 25.17,
-      "turnoverMn": 26996.2,
+      "turnoverMn": 26996.0,
       "history60": [
         695.0,
         655.0,
