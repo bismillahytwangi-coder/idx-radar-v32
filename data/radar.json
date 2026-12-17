@@ -1,7 +1,7 @@
 {
   "engine": "IDX Radar & Tracker V3.2 (GitHub Actions Python Engine)",
-  "updatedAtWib": "2026-12-17 16:28 WIB",
-  "runtimeSec": 41.3,
+  "updatedAtWib": "2026-12-17 17:10 WIB",
+  "runtimeSec": 77.1,
   "totalScanned": 945,
   "totalPassed": 18,
   "regulation": "SK Direksi BEI Kep-00158/BEI/10-2026 (ARB 7% >= Rp15; Rp1 Rp1-Rp14)",
@@ -22,7 +22,7 @@
       "breakout": true,
       "arbFloor": 266,
       "distArbPct": 24.43,
-      "turnoverMn": 70555.3,
+      "turnoverMn": 70555.2,
       "history60": [
         655.0,
         625.0,
@@ -102,7 +102,7 @@
       "breakout": true,
       "arbFloor": 458,
       "distArbPct": 21.03,
-      "turnoverMn": 9035.3,
+      "turnoverMn": 9034.4,
       "history60": [
         430.0,
         440.0,
@@ -342,7 +342,7 @@
       "breakout": true,
       "arbFloor": 765,
       "distArbPct": 9.47,
-      "turnoverMn": 12780.1,
+      "turnoverMn": 12779.4,
       "history60": [
         815.0,
         775.0,
@@ -422,7 +422,7 @@
       "breakout": true,
       "arbFloor": 2230,
       "distArbPct": 11.51,
-      "turnoverMn": 40191.0,
+      "turnoverMn": 40189.2,
       "history60": [
         3990.0,
         3980.0,
@@ -502,7 +502,7 @@
       "breakout": false,
       "arbFloor": 112,
       "distArbPct": 9.68,
-      "turnoverMn": 611.5,
+      "turnoverMn": 611.3,
       "history60": [
         109.0,
         100.0,
@@ -662,7 +662,7 @@
       "breakout": false,
       "arbFloor": 2640,
       "distArbPct": 7.69,
-      "turnoverMn": 1377.9,
+      "turnoverMn": 1377.7,
       "history60": [
         2630.0,
         2560.0,
@@ -734,7 +734,7 @@
       "prevClose": 366,
       "score": 76,
       "gatesPassed": 5,
-      "rvol": 0.62,
+      "rvol": 0.61,
       "cmf": 0.43,
       "adx": 28.2,
       "rsi": 63.5,
@@ -742,7 +742,7 @@
       "breakout": false,
       "arbFloor": 342,
       "distArbPct": 8.06,
-      "turnoverMn": 3869.6,
+      "turnoverMn": 3846.6,
       "history60": [
         342.0,
         342.0,
@@ -902,7 +902,7 @@
       "breakout": false,
       "arbFloor": 6600,
       "distArbPct": 6.38,
-      "turnoverMn": 2544.3,
+      "turnoverMn": 2542.2,
       "history60": [
         6721.16,
         6767.67,
@@ -1382,7 +1382,7 @@
       "breakout": false,
       "arbFloor": 5150,
       "distArbPct": 7.62,
-      "turnoverMn": 174446.2,
+      "turnoverMn": 174445.7,
       "history60": [
         4594.44,
         4574.85,
