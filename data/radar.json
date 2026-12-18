@@ -1,7 +1,7 @@
 {
   "engine": "IDX Radar & Tracker V3.2 (GitHub Actions Python Engine)",
-  "updatedAtWib": "2026-12-18 16:27 WIB",
-  "runtimeSec": 69.9,
+  "updatedAtWib": "2026-12-18 17:08 WIB",
+  "runtimeSec": 41.4,
   "totalScanned": 945,
   "totalPassed": 23,
   "regulation": "SK Direksi BEI Kep-00158/BEI/10-2026 (ARB 7% >= Rp15; Rp1 Rp1-Rp14)",
@@ -22,7 +22,7 @@
       "breakout": false,
       "arbFloor": 290,
       "distArbPct": 9.38,
-      "turnoverMn": 18685.6,
+      "turnoverMn": 18672.6,
       "history60": [
         258.0,
         260.0,
@@ -102,7 +102,7 @@
       "breakout": true,
       "arbFloor": 2350,
       "distArbPct": 25.4,
-      "turnoverMn": 213907.0,
+      "turnoverMn": 213904.8,
       "history60": [
         3980.0,
         4150.0,
@@ -174,7 +174,7 @@
       "prevClose": 580,
       "score": 90,
       "gatesPassed": 5,
-      "rvol": 3.11,
+      "rvol": 3.1,
       "cmf": 0.41,
       "adx": 29.8,
       "rsi": 87.1,
@@ -182,7 +182,7 @@
       "breakout": false,
       "arbFloor": 540,
       "distArbPct": 9.24,
-      "turnoverMn": 2032.5,
+      "turnoverMn": 2031.9,
       "history60": [
         440.0,
         430.0,
@@ -342,7 +342,7 @@
       "breakout": true,
       "arbFloor": 346,
       "distArbPct": 7.98,
-      "turnoverMn": 13264.7,
+      "turnoverMn": 13264.6,
       "history60": [
         342.0,
         342.0,
@@ -902,7 +902,7 @@
       "breakout": false,
       "arbFloor": 3740,
       "distArbPct": 9.0,
-      "turnoverMn": 2675.6,
+      "turnoverMn": 2673.1,
       "history60": [
         4020.0,
         4090.0,
@@ -1062,7 +1062,7 @@
       "breakout": false,
       "arbFloor": 505,
       "distArbPct": 9.01,
-      "turnoverMn": 12827.8,
+      "turnoverMn": 12827.7,
       "history60": [
         498.0,
         498.0,
@@ -1142,7 +1142,7 @@
       "breakout": false,
       "arbFloor": 128,
       "distArbPct": 9.86,
-      "turnoverMn": 2295.4,
+      "turnoverMn": 2295.0,
       "history60": [
         77.0,
         73.0,
@@ -1222,7 +1222,7 @@
       "breakout": false,
       "arbFloor": 6075,
       "distArbPct": 15.33,
-      "turnoverMn": 8518.9,
+      "turnoverMn": 8517.4,
       "history60": [
         15000.0,
         14650.0,
@@ -1382,7 +1382,7 @@
       "breakout": false,
       "arbFloor": 2660,
       "distArbPct": 7.32,
-      "turnoverMn": 940.2,
+      "turnoverMn": 932.8,
       "history60": [
         2560.0,
         2590.0,
@@ -1462,7 +1462,7 @@
       "breakout": false,
       "arbFloor": 3500,
       "distArbPct": 10.03,
-      "turnoverMn": 867792.5,
+      "turnoverMn": 867791.7,
       "history60": [
         4020.0,
         4030.0,
@@ -1542,7 +1542,7 @@
       "breakout": false,
       "arbFloor": 2660,
       "distArbPct": 12.5,
-      "turnoverMn": 1002693.5,
+      "turnoverMn": 1002690.5,
       "history60": [
         3140.0,
         3170.0,
@@ -1622,7 +1622,7 @@
       "breakout": false,
       "arbFloor": 5225,
       "distArbPct": 12.55,
-      "turnoverMn": 1119025.5,
+      "turnoverMn": 1119024.9,
       "history60": [
         6188.69,
         6114.12,
@@ -1702,7 +1702,7 @@
       "breakout": false,
       "arbFloor": 5200,
       "distArbPct": 7.14,
-      "turnoverMn": 298686.1,
+      "turnoverMn": 298685.5,
       "history60": [
         4574.85,
         4604.24,
@@ -1782,7 +1782,7 @@
       "breakout": false,
       "arbFloor": 625,
       "distArbPct": 10.07,
-      "turnoverMn": 5144.1,
+      "turnoverMn": 5144.0,
       "history60": [
         635.0,
         630.0,
